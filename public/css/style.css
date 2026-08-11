@@ -62,7 +62,7 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .hero__stats li{flex:1 1 auto;min-width:0}
 .hero__stats strong{display:block;font-weight:300;font-size:clamp(1.1rem,1.6vw,1.45rem);letter-spacing:-.03em;white-space:nowrap}
 .hero__stats span{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-.hero__media{position:relative;background:#04202f}
+.hero__media{position:relative;background:#04202f;max-height:min(76svh,720px)}
 .hero__media img{width:100%;height:100%;object-fit:cover;object-position:top center}
 .hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--color-secondary),transparent 32%),linear-gradient(0deg,rgba(8,60,87,.65),transparent 45%)}
 .pills{position:absolute;z-index:2;left:clamp(16px,3vw,34px);bottom:clamp(24px,5vh,54px);list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
@@ -168,7 +168,7 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .reveal.is-in{opacity:1;transform:none}
 @media (max-width:1000px){
   .hero{grid-template-columns:1fr;min-height:0}
-  .hero__media{min-height:44vh;order:-1}
+  .hero__media{min-height:44vh;max-height:52vh;order:-1}
   .hero__media::after{background:linear-gradient(0deg,var(--color-secondary),transparent 55%)}
   .hero__text{padding:clamp(40px,6vh,64px) var(--pad) clamp(32px,5vh,48px) var(--pad)}
   .hero h1{margin-bottom:.9rem}
