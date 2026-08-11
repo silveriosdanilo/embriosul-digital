@@ -192,3 +192,6 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+.nav__links a.btn--light{color:var(--color-secondary)}
+.nav__links a.btn--light:hover{color:#fff}
