@@ -168,9 +168,12 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .reveal.is-in{opacity:1;transform:none}
 @media (max-width:1000px){
   .hero{grid-template-columns:1fr;min-height:0}
-  .hero__media{min-height:62vh;order:-1}
+  .hero__media{min-height:44vh;order:-1}
   .hero__media::after{background:linear-gradient(0deg,var(--color-secondary),transparent 55%)}
-  .hero__text{padding-top:clamp(40px,6vh,64px)}
+  .hero__text{padding:clamp(40px,6vh,64px) var(--pad) clamp(32px,5vh,48px) var(--pad)}
+  .hero h1{margin-bottom:.9rem}
+  .hero__stats{flex-wrap:wrap;gap:14px 22px;margin-top:22px;padding-top:.75rem}
+  .hero__stats li{max-width:none}
   .editorial,.courses,.creds,.teachers{grid-template-columns:repeat(2,1fr)}
   .editorial article:nth-child(3n){border-right:1px solid var(--hair)}
   .editorial article:nth-child(2n),.creds>div:nth-child(2n){border-right:0}
