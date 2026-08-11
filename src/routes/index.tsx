@@ -1,24 +1,26 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+// The Embriosul site is a standalone HTML/CSS/vanilla-JS build served from
+// /public (public/index.html). "/" forwards to it.
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "Embriosul — Formação prática em Embriologia e RHA" },
+      {
+        name: "description",
+        content:
+          "Escola de educação profissional em Embriologia e Reprodução Humana Assistida. Teoria online ao vivo e práticas presenciais em Curitiba/PR.",
+      },
+      { property: "og:title", content: "Embriosul — Formação prática em Embriologia e RHA" },
+      {
+        property: "og:description",
+        content:
+          "Da teoria à prática de laboratório de FIV: capacitação técnica com corpo docente atuante em clínicas de reprodução humana.",
+      },
+    ],
+  }),
+  beforeLoad: () => {
+    throw redirect({ href: "/index.html" });
+  },
+  component: () => null,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
