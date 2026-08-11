@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Embriosul">
+  <circle cx="24" cy="24" r="21" fill="none" stroke="#05BEC6" stroke-width="1.2"/>
+  <circle cx="24" cy="24" r="13" fill="none" stroke="#05BEC6" stroke-width="1.2" opacity=".6"/>
+  <circle cx="24" cy="24" r="6" fill="#05BEC6"/>
+  <circle cx="35" cy="14" r="2.4" fill="#05BEC6" opacity=".8"/>
+</svg>
