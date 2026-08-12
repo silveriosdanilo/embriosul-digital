@@ -50,13 +50,24 @@
       <a class="btn btn--ghost" href="#sobre">Saiba mais sobre a Embriosul</a>
     </div>
     <ul class="hero__stats">
-      <li><strong>[NÚMERO DE ALUNOS]</strong><span>Alunos capacitados</span></li>
-      <li><strong>[ANOS DE EXPERIÊNCIA]</strong><span>Anos de experiência</span></li>
-      <li><strong>[NÚMERO DE CURSOS]</strong><span>Cursos realizados</span></li>
+      <li><strong>+380</strong><span>Alunos capacitados</span></li>
+      <li><strong>11</strong><span>Anos de experiência</span></li>
+      <li><strong>24</strong><span>Turmas realizadas</span></li>
+      <li><strong>98%</strong><span>Satisfação das turmas</span></li>
     </ul>
+    <p class="small muted-light">Números demonstrativos para visualização.</p>
   </div>
-  <div class="hero__media">
-    <img src="assets/images/rayssa-hero.jpg" alt="Rayssa Alves de Lima, diretora da Embriosul" width="1024" height="1536">
+  <div class="hero__media" id="heroMedia">
+    <div class="hero__slide is-active">
+      <img src="assets/images/rayssa-hero.jpg" alt="Rayssa Alves de Lima, diretora da Embriosul" width="760" height="998">
+    </div>
+    <div class="hero__slide">
+      <video src="assets/video/hero.mp4" poster="assets/images/hero-video-poster.jpg" muted loop playsinline preload="metadata" aria-label="Rotina do laboratório de FIV"></video>
+    </div>
+    <div class="hero__slide">
+      <img src="assets/images/lab-hero.jpg" alt="Laboratório de reprodução humana assistida" width="768" height="1024" loading="lazy">
+    </div>
+    <div class="hero__dots" id="heroDots" role="tablist" aria-label="Trocar mídia do hero"></div>
     <ul class="pills" aria-label="Nossos princípios">
       <li><i class="dot"></i>Prática real</li>
       <li><i class="dot"></i>Rigor técnico</li>
@@ -91,7 +102,7 @@
 </section>
 
 <!-- SOBRE -->
-<section class="section" id="sobre">
+<section class="section tone-tint" id="sobre">
   <div class="wrap sobre reveal">
     <div>
       <p class="eyebrow eyebrow--dark"><i class="dot"></i>Sobre a Embriosul</p>
@@ -106,7 +117,7 @@
 </section>
 
 <!-- DIFERENCIAIS -->
-<section class="section section--tight">
+<section class="section section--tight tone-light">
   <div class="wrap reveal">
     <p class="eyebrow eyebrow--dark"><i class="dot"></i>Diferenciais</p>
     <h2 class="mb">O que separa quem sabe da teoria de quem domina a rotina.</h2>
@@ -122,7 +133,7 @@
 </section>
 
 <!-- CURSOS -->
-<section class="section" id="cursos">
+<section class="section tone-tint" id="cursos">
   <div class="wrap reveal">
     <p class="eyebrow eyebrow--dark"><i class="dot"></i>Cursos</p>
     <h2 class="mb">Formações por modalidade.</h2>
@@ -138,39 +149,39 @@
         <h3>FIV na Prática</h3>
         <p>Introdução ao laboratório de reprodução humana. Dia 1 expositivo: fisiologia, estímulo ovariano, etapas pré-ICSI, ICSI, punção, cultivo e transferência. Dia 2 prático: placas, CQ, cateter e beads.</p>
         <p class="course__meta">Rayssa Alves de Lima</p>
-        <a class="link" href="#contato">Consulte valores e turmas</a>
+        <a class="link" href="cursos/fiv-na-pratica.html">Ver página do curso</a>
       </article>
       <article class="course" data-mode="hibrido">
         <p class="course__tag">Híbrido · Online ao vivo + prática</p>
         <h3>Espermograma + Processamento Seminal</h3>
         <p>Formação Completa em Andrologia: análise macro e microscópica, vitalidade, morfologia e interpretação (OMS 6ª ed., 2021); capacitação espermática, gradiente, Swim-Up, Sperm Wash e microfluídica.</p>
         <p class="course__meta">Rayssa, Dani e Ivana · Certificado incluso</p>
-        <a class="link" href="#contato">Consulte valores e turmas</a>
+        <a class="link" href="cursos/espermograma-processamento-seminal.html">Ver página do curso</a>
       </article>
       <article class="course" data-mode="online">
         <p class="course__tag">Online · 6h</p>
         <h3>Manejo Clínico em Reprodução Assistida</h3>
         <p>Ciclo menstrual e fisiologia hormonal, manejo para coito programado e IIU, protocolos de estímulo para FIV, preparo endometrial, fórum clínico e conexão clínica ↔ laboratório.</p>
         <p class="course__meta">Médicos especialistas + biomédica embriologista</p>
-        <a class="link" href="#contato">Consulte valores e turmas</a>
+        <a class="link" href="cursos/manejo-clinico-reproducao-assistida.html">Ver página do curso</a>
       </article>
       <article class="course course--soon" data-mode="presencial">
         <p class="course__tag">Em breve · conteúdo demonstrativo</p>
         <h3>Vitrificação, ICSI e Biópsia de blastocisto</h3>
         <p>Capacitação espermática, vitrificação de oócitos e embriões, ICSI (do zero ou aperfeiçoamento) e biópsia de blastocisto. Ementas ainda não divulgadas.</p>
-        <a class="link" href="#contato">Quero ser avisado</a>
+        <a class="link" href="cursos/vitrificacao-icsi-biopsia.html">Ver página do curso</a>
       </article>
       <article class="course course--soon" data-mode="online">
         <p class="course__tag">Em breve · conteúdo demonstrativo</p>
         <h3>Carreira e controle clínico da RHA</h3>
         <p>Como ingressar e se manter na área e controle clínico da RHA para embriologistas. Ementas ainda não divulgadas.</p>
-        <a class="link" href="#contato">Quero ser avisado</a>
+        <a class="link" href="cursos/carreira-controle-clinico-rha.html">Ver página do curso</a>
       </article>
       <article class="course course--soon" data-mode="hibrido">
         <p class="course__tag">Em breve · conteúdo demonstrativo</p>
         <h3>Treinamentos personalizados</h3>
         <p>Programas sob demanda para clínicas e equipes. Formato e carga horária definidos caso a caso.</p>
-        <a class="link" href="#contato">Falar com a equipe</a>
+        <a class="link" href="cursos/treinamentos-personalizados.html">Ver página do curso</a>
       </article>
     </div>
   </div>
@@ -193,7 +204,7 @@
 </section>
 
 <!-- AUTORIDADE -->
-<section class="section section--tight">
+<section class="section section--tight tone-light">
   <div class="wrap reveal">
     <p class="eyebrow eyebrow--dark"><i class="dot"></i>Autoridade e credenciais</p>
     <div class="creds">
@@ -206,7 +217,7 @@
 </section>
 
 <!-- DOCENTES -->
-<section class="section" id="docentes">
+<section class="section tone-tint" id="docentes">
   <div class="wrap reveal">
     <p class="eyebrow eyebrow--dark"><i class="dot"></i>Corpo docente</p>
     <h2 class="mb">Quem ensina.</h2>
@@ -234,7 +245,7 @@
 </section>
 
 <!-- DEPOIMENTOS -->
-<section class="section section--tight" id="depoimentos">
+<section class="section section--tight tone-light" id="depoimentos">
   <div class="wrap reveal">
     <p class="eyebrow eyebrow--dark"><i class="dot"></i>Depoimentos · conteúdo demonstrativo</p>
     <div class="slider" id="slider">
@@ -262,7 +273,7 @@
 </section>
 
 <!-- CONTATO -->
-<section class="section" id="contato">
+<section class="section tone-tint" id="contato">
   <div class="wrap contact reveal">
     <div>
       <p class="eyebrow eyebrow--dark"><i class="dot"></i>Contato</p>
