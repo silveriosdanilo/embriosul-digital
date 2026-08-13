@@ -115,6 +115,45 @@ function initHeroSlides(){
   function restart(){if(timer)clearTimeout(timer);if(reduce)return;timer=setTimeout(function(){show(i+1);restart();},duration());}
   show(0);restart();
 }
+
+/* ===== Lightbox: galeria de fotos e depoimentos em vídeo ===== */
+function initLightbox(){
+  var triggers=document.querySelectorAll('[data-lightbox],[data-video]');
+  if(!triggers.length)return;
+  var box=document.createElement('div');
+  box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.hidden=false;
+  box.innerHTML='<button class="lightbox__close" type="button" aria-label="Fechar">✕</button><div class="lightbox__stage"></div><p class="lightbox__cap"></p>';
+  document.body.appendChild(box);
+  var stage=box.querySelector('.lightbox__stage'),cap=box.querySelector('.lightbox__cap'),last=null;
+  function close(){
+    box.classList.remove('is-open');stage.innerHTML='';cap.textContent='';
+    document.documentElement.style.overflow='';
+    if(last&&last.focus)last.focus();
+  }
+  function open(el){
+    last=el;stage.innerHTML='';
+    var caption=el.getAttribute('data-caption')||'';
+    var video=el.getAttribute('data-video');
+    if(video){
+      var v=document.createElement('video');
+      v.src=video;v.controls=true;v.autoplay=true;v.playsInline=true;
+      var poster=el.getAttribute('data-poster');if(poster)v.poster=poster;
+      stage.appendChild(v);
+    }else{
+      var img=document.createElement('img');
+      img.src=el.getAttribute('data-lightbox');img.alt=caption;
+      stage.appendChild(img);
+    }
+    cap.textContent=caption;
+    box.classList.add('is-open');
+    document.documentElement.style.overflow='hidden';
+    box.querySelector('.lightbox__close').focus();
+  }
+  triggers.forEach(function(t){t.addEventListener('click',function(){open(t);});});
+  box.querySelector('.lightbox__close').addEventListener('click',close);
+  box.addEventListener('click',function(e){if(e.target===box)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))close();});
+}
 document.addEventListener('DOMContentLoaded',function(){
-  initNavigation();initHeroSlides();initScrollReveal();initCourseFilters();initTestimonials();initContactForm();initBackToTop();initYear();
+  initNavigation();initHeroSlides();initScrollReveal();initCourseFilters();initTestimonials();initContactForm();initBackToTop();initYear();initLightbox();
 });
