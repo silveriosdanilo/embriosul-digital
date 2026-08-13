@@ -242,3 +242,9 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 
 .nav__links a.btn--light{color:var(--color-secondary)}
 .nav__links a.btn--light:hover{color:#fff}
+
+/* lista numerada em duas colunas (Em breve) */
+.numlist.editorial-two{display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(30px,5vw,70px)}
+.numlist a{color:inherit;border-bottom:1px solid rgba(13,39,51,.25);padding-bottom:1px}
+.numlist a:hover{color:var(--color-primary-dark)}
+@media (max-width:760px){.numlist.editorial-two{grid-template-columns:1fr}}
