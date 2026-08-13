@@ -249,3 +249,7 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .numlist a:hover{color:var(--color-primary-dark)}
 @media (max-width:760px){.numlist.editorial-two{grid-template-columns:1fr}}
 .editorial article>h3,.editorial article>p{grid-column:2}
+/* cards de docentes — proporção uniforme */
+.teachers{align-items:start}
+.teacher .avatar{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:0;display:block}
+.teacher{overflow:hidden}
