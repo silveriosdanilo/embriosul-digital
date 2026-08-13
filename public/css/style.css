@@ -248,3 +248,4 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .numlist a{color:inherit;border-bottom:1px solid rgba(13,39,51,.25);padding-bottom:1px}
 .numlist a:hover{color:var(--color-primary-dark)}
 @media (max-width:760px){.numlist.editorial-two{grid-template-columns:1fr}}
+.editorial article>h3,.editorial article>p{grid-column:2}
