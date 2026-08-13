@@ -18,6 +18,14 @@ function initScrollReveal(){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){
     items.forEach(function(el){el.classList.add('is-in');});return;
   }
+  // stagger children for a cascading reveal
+  items.forEach(function(el){
+    var kids=el.querySelectorAll('.editorial article,.course,.teacher,.numlist li,.creds>div,.stack>*');
+    Array.prototype.forEach.call(kids,function(k,i){
+      k.classList.add('reveal-child');
+      k.style.transitionDelay=(Math.min(i,8)*70)+'ms';
+    });
+  });
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});
   },{threshold:.12});
