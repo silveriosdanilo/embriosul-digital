@@ -321,6 +321,8 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .vidcard:hover .vidcard__play{background:var(--color-primary);color:#fff;scale:1.08}
 .vidcard__body{display:block;padding:1.1rem 1.2rem 1.3rem}
 .vidcard__body h3{margin-bottom:.35rem}
+.vidgrid:has(> .vidcard:only-child){grid-template-columns:minmax(0,640px);justify-content:start}
+.vidgrid > .vidcard:only-child .vidcard__thumb{aspect-ratio:16/9}
 .vidcard__body p{margin:0;font-size:.86rem;color:var(--color-text-muted)}
 .vidcard__meta{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--color-primary-dark);margin-bottom:.5rem}
 /* lightbox */
