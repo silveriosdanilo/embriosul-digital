@@ -132,7 +132,7 @@ function initHeroSlides(){
       var on=idx===i;
       s.classList.toggle('is-active',on);
       var v=s.querySelector('video');
-      if(v){if(on){v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}}
+      if(v){if(on){try{v.currentTime=0;}catch(e){}loadVideo(v);}else{v.pause();}}
     });
     buttons.forEach(function(b,idx){b.setAttribute('aria-selected',String(idx===i));});
   }
@@ -183,5 +183,5 @@ function initLightbox(){
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))close();});
 }
 document.addEventListener('DOMContentLoaded',function(){
-  initNavigation();initHeroSlides();initScrollReveal();initCourseFilters();initTestimonials();initContactForm();initBackToTop();initYear();initLightbox();
+  initNavigation();initLazyVideo();initHeroSlides();initScrollReveal();initCourseFilters();initTestimonials();initContactForm();initBackToTop();initYear();initLightbox();
 });
