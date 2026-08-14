@@ -381,3 +381,6 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .ig__item:hover .ig__cap,.ig__item:focus-visible .ig__cap{opacity:1;transform:none}
 .ig__foot{margin-top:clamp(16px,2vw,26px)}
 @media (max-width:860px){.ig{grid-template-columns:repeat(2,1fr)}}
+.ig--3{grid-template-columns:repeat(3,1fr)}
+.media .ig__item{border-color:var(--hair-light)}
+@media (max-width:860px){.ig--3{grid-template-columns:repeat(2,1fr)}}
