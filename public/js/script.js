@@ -89,7 +89,7 @@ function initHeroSlides(){
   var root=document.getElementById('heroMedia');if(!root)return;
   var slides=Array.prototype.slice.call(root.querySelectorAll('.hero__slide'));
   var dots=document.getElementById('heroDots');
-  function playAll(){slides.forEach(function(s){var v=s.querySelector('video');if(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}});}
+  function playAll(){slides.forEach(function(s){var v=s.querySelector('video');if(v)loadVideo(v);});}
   if(slides.length<2){if(dots)dots.remove();playAll();return;}
   var i=0,timer=null,reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var buttons=slides.map(function(s,idx){
