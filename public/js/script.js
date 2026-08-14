@@ -1,3 +1,31 @@
+/* ===== mídia leve: vídeo só carrega quando visível e se a conexão permitir ===== */
+function saveData(){
+  var c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+  if(!c)return false;
+  if(c.saveData)return true;
+  return /(^|-)2g$/.test(c.effectiveType||'');
+}
+function loadVideo(v){
+  if(!v)return;
+  if(saveData())return; /* mantém apenas o poster */
+  var src=v.getAttribute('data-src');
+  if(src&&!v.src){v.src=src;v.removeAttribute('data-src');v.load();}
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var p=v.play();if(p&&p.catch)p.catch(function(){});
+}
+function initLazyVideo(){
+  var videos=Array.prototype.slice.call(document.querySelectorAll('video[data-src]'));
+  if(!videos.length)return;
+  if(!('IntersectionObserver' in window)){videos.forEach(loadVideo);return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      var v=e.target;
+      if(e.isIntersecting){loadVideo(v);}
+      else if(!v.paused){v.pause();} /* não gasta CPU/rede fora da tela */
+    });
+  },{rootMargin:'200px 0px'});
+  videos.forEach(function(v){io.observe(v);});
+}
 function initNavigation(){
   var nav=document.getElementById('nav'),toggle=document.getElementById('navToggle'),links=document.getElementById('navLinks');
   if(!nav||!toggle||!links)return;
