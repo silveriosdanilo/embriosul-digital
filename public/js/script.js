@@ -84,25 +84,57 @@ function initTestimonials(){
   document.getElementById('nextSlide').addEventListener('click',function(){show(i+1);});
   show(0);
 }
+/* Número de WhatsApp da Embriosul — atualize aqui (formato internacional, só dígitos) */
+var WA_NUMBER='5541999999999';
+function waLink(msg){return 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg);}
+function initWhatsAppLinks(){
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    var ctx=a.getAttribute('data-wa')||'';
+    a.href=waLink('Olá! Vim pelo site da Embriosul'+(ctx?' — '+ctx:'')+'. Gostaria de saber sobre valores, datas e vagas.');
+    a.target='_blank';a.rel='noopener';
+  });
+}
 function initContactForm(){
   var form=document.getElementById('contactForm');if(!form)return;
   var status=document.getElementById('formStatus');
+  var LIMITS={nome:100,email:255,telefone:20,cidade:80,formacao:80,curso:120,mensagem:1000};
   function setErr(name,msg){
     var el=form.querySelector('.err[data-for="'+name+'"]');if(el)el.textContent=msg||'';
   }
+  function val(n){var i=form.elements[n];return i?(i.value||'').trim():'';}
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var ok=true;
     ['nome','email','telefone','curso','mensagem'].forEach(function(n){
-      var input=form.elements[n],v=(input.value||'').trim();
+      var v=val(n);
       if(!v){setErr(n,'Campo obrigatório');ok=false;return;}
+      if(v.length>LIMITS[n]){setErr(n,'Texto muito longo');ok=false;return;}
       if(n==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){setErr(n,'E-mail inválido');ok=false;return;}
       if(n==='telefone'&&v.replace(/\D/g,'').length<10){setErr(n,'Telefone incompleto');ok=false;return;}
       setErr(n,'');
     });
-    status.textContent=ok
-      ? 'Dados válidos. O envio ainda não está ativo: este formulário é demonstrativo e aguarda integração. Use o telefone ou e-mail de contato.'
-      : 'Revise os campos destacados.';
+    if(!ok){status.textContent='Revise os campos destacados.';return;}
+    var msg='Olá! Vim pelo site da Embriosul.\n'
+      +'Nome: '+val('nome')+'\n'
+      +'E-mail: '+val('email')+'\n'
+      +'WhatsApp: '+val('telefone')+'\n'
+      +(val('cidade')?'Cidade: '+val('cidade')+'\n':'')
+      +(val('formacao')?'Formação: '+val('formacao')+'\n':'')
+      +'Curso de interesse: '+val('curso')+'\n'
+      +'Mensagem: '+val('mensagem');
+    status.textContent='Abrindo o WhatsApp com seus dados. Se a janela não abrir, toque no botão flutuante de WhatsApp.';
+    window.open(waLink(msg),'_blank','noopener');
+  });
+}
+function initHeroVideoControl(){
+  var media=document.getElementById('heroMedia');if(!media)return;
+  var v=media.querySelector('video');if(!v)return;
+  var btn=document.createElement('button');
+  btn.type='button';btn.className='vidpause';btn.setAttribute('aria-label','Pausar vídeo de fundo');btn.textContent='❙❙';
+  media.appendChild(btn);
+  btn.addEventListener('click',function(){
+    if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){});btn.textContent='❙❙';btn.setAttribute('aria-label','Pausar vídeo de fundo');}
+    else{v.pause();btn.textContent='▶';btn.setAttribute('aria-label','Reproduzir vídeo de fundo');}
   });
 }
 function initBackToTop(){
@@ -183,5 +215,5 @@ function initLightbox(){
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))close();});
 }
 document.addEventListener('DOMContentLoaded',function(){
-  initNavigation();initLazyVideo();initHeroSlides();initScrollReveal();initCourseFilters();initTestimonials();initContactForm();initBackToTop();initYear();initLightbox();
+  initNavigation();initLazyVideo();initHeroSlides();initScrollReveal();initCourseFilters();initTestimonials();initContactForm();initWhatsAppLinks();initHeroVideoControl();initBackToTop();initYear();initLightbox();
 });
