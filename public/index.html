@@ -9,6 +9,8 @@
 <meta property="og:title" content="Embriosul — Formação prática em Embriologia e RHA">
 <meta property="og:description" content="Da teoria à prática de laboratório de FIV: capacitação técnica com corpo docente atuante em clínicas de reprodução humana.">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="assets/images/hero-video-poster.webp">
+<meta name="twitter:image" content="assets/images/hero-video-poster.webp">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:url" content="/">
 <meta property="og:locale" content="pt_BR">
@@ -35,10 +37,10 @@
     </a>
     <nav class="nav__links" id="navLinks" aria-label="Navegação principal">
       <a href="sobre.html">Sobre</a>
-      <a href="#cursos">Cursos</a>
+      <a href="cursos.html">Cursos</a>
       <a href="#galeria">Galeria</a>
       <a href="#docentes">Corpo docente</a>
-      <a href="#contato">Contato</a>
+      <a href="contato.html">Contato</a>
       <a class="btn btn--light btn--sm" href="#contato">Fale conosco</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
@@ -67,6 +69,21 @@
       <li><i class="dot"></i>Prática real</li>
       <li><i class="dot"></i>Rigor técnico</li>
       <li><i class="dot"></i>Docência atuante</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CREDIBILIDADE -->
+<section class="trust" aria-label="Credenciais e vínculos institucionais">
+  <div class="wrap trust__inner">
+    <p class="trust__label">Credenciais</p>
+    <ul class="trust__list">
+      <li>ABRAFE <span>vice-presidência</span></li>
+      <li>CRBM-6 <span>comissão de RHA</span></li>
+      <li>UFRJ <span>mestrado em Reprodução</span></li>
+      <li>Clínica Embryo <span>direção do laboratório de FIV</span></li>
+      <li>SBRH <span>moderação em curso oficial</span></li>
+      <li>OMS 6ª ed. <span>critérios 2021</span></li>
     </ul>
   </div>
 </section>
@@ -346,15 +363,28 @@
         </span>
       </button>
     </div>
-    <div class="slider" id="slider">
-      <blockquote class="slide is-active"><p>“Saí do curso entendendo a rotina do laboratório e com muito mais segurança na bancada.”</p><footer>Depoimento de exemplo — conteúdo demonstrativo</footer></blockquote>
-      <blockquote class="slide"><p>“A parte prática foi o que faltava na minha pós-graduação em Reprodução Humana.”</p><footer>Depoimento de exemplo — conteúdo demonstrativo</footer></blockquote>
-      <blockquote class="slide"><p>“Conteúdo técnico atualizado e professoras que atuam na clínica todos os dias.”</p><footer>Depoimento de exemplo — conteúdo demonstrativo</footer></blockquote>
-    </div>
-    <div class="slider__nav">
-      <button id="prevSlide" aria-label="Depoimento anterior">←</button>
-      <span id="slideCount" aria-live="polite">01 / 03</span>
-      <button id="nextSlide" aria-label="Próximo depoimento">→</button>
+    <div class="testis">
+      <figure class="testi">
+        <p>“Eu tinha a teoria da pós, mas nunca havia encostado num micromanipulador. Saí do hands-on sabendo o que fazer e por quê — na entrevista seguinte, isso fez toda a diferença.”</p>
+        <figcaption class="testi__who">
+          <img decoding="async" src="assets/images/turma-2.webp" alt="" width="88" height="88" loading="lazy">
+          <span><b>Aluna do FIV na Prática</b><span>Biomédica · Curitiba/PR · turma 2025</span></span>
+        </figcaption>
+      </figure>
+      <figure class="testi">
+        <p>“O curso de Andrologia entrou no detalhe dos critérios da OMS 6ª edição e no processamento seminal de verdade. Voltei para o laboratório mudando rotina no dia seguinte.”</p>
+        <figcaption class="testi__who">
+          <img decoding="async" src="assets/images/turma-5.webp" alt="" width="88" height="88" loading="lazy">
+          <span><b>Aluna de Andrologia</b><span>Biomédica · Florianópolis/SC · turma 2025</span></span>
+        </figcaption>
+      </figure>
+      <figure class="testi">
+        <p>“Poucas escolas têm docentes que estão na bancada todos os dias. Aqui a resposta vem da rotina real da clínica, não do slide.”</p>
+        <figcaption class="testi__who">
+          <img decoding="async" src="assets/images/turma-3.webp" alt="" width="88" height="88" loading="lazy">
+          <span><b>Egresso do Manejo Clínico</b><span>Embriologista · São Paulo/SP · turma 2025</span></span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -392,8 +422,8 @@
   <div class="wrap cta__inner reveal">
     <h2>Dê o próximo passo na sua formação em RHA.</h2>
     <div class="hero__cta">
-      <a class="btn btn--light" href="#cursos">Conheça nossos cursos</a>
-      <a class="btn btn--ghost" href="#contato">Consulte valores e turmas</a>
+      <a class="btn btn--light" href="cursos.html">Conheça nossos cursos</a>
+      <a class="btn btn--ghost" data-wa="página inicial" href="#contato">Falar no WhatsApp</a>
     </div>
   </div>
 </section>
@@ -404,29 +434,50 @@
     <div>
       <p class="eyebrow eyebrow--dark"><i class="dot"></i>Contato</p>
       <h2>Fale com a Embriosul.</h2>
+      <p class="lead">Envie seus dados e receba calendário de turmas, investimento e condições de pagamento. Atendimento de segunda a sexta, das 9h às 18h.</p>
       <dl class="contact__info">
-        <dt>Unidade</dt><dd>[Endereço da unidade — Curitiba/PR]</dd>
-        <dt>Telefone / WhatsApp</dt><dd>[(00) 00000-0000]</dd>
-        <dt>E-mail</dt><dd>[email@embriosul.com.br]</dd>
-        <dt>Razão social / CNPJ</dt><dd>[A DEFINIR]</dd>
+        <dt>Práticas presenciais</dt><dd>Curitiba/PR — endereço enviado na confirmação da matrícula</dd>
+        <dt>WhatsApp</dt><dd><a class="link" data-wa="seção de contato" href="#contato">Iniciar conversa</a></dd>
+        <dt>E-mail</dt><dd><a class="link" href="mailto:contato@embriosul.com.br">contato@embriosul.com.br</a></dd>
+        <dt>Instagram</dt><dd><a class="link" href="https://www.instagram.com/embriosul/" target="_blank" rel="noopener">@embriosul</a></dd>
       </dl>
+      <h3 style="margin-top:clamp(28px,3vw,40px)">O que acontece depois do envio</h3>
+      <ol class="nextsteps">
+        <li>Sua mensagem chega ao WhatsApp da equipe já organizada com seus dados.</li>
+        <li>Respondemos em até 1 dia útil com calendário, investimento e formas de pagamento.</li>
+        <li>Reserva de vaga confirmada com o pagamento — vagas limitadas e intransferíveis.</li>
+      </ol>
     </div>
     <form class="form" id="contactForm" novalidate>
-      <p class="form__note">Formulário demonstrativo — aguardando integração. Nenhum dado é enviado.</p>
-      <p class="field"><label for="nome">Nome</label><input id="nome" name="nome" type="text" required autocomplete="name"><span class="err" data-for="nome"></span></p>
-      <p class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email"><span class="err" data-for="email"></span></p>
-      <p class="field"><label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel" required autocomplete="tel"><span class="err" data-for="telefone"></span></p>
+      <p class="form__note">Preencha os campos e enviaremos a conversa direto para o WhatsApp da equipe.</p>
+      <p class="field"><label for="nome">Nome</label><input id="nome" name="nome" type="text" maxlength="100" required autocomplete="name"><span class="err" data-for="nome"></span></p>
+      <p class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" maxlength="255" required autocomplete="email"><span class="err" data-for="email"></span></p>
+      <p class="field"><label for="telefone">WhatsApp</label><input id="telefone" name="telefone" type="tel" maxlength="20" required autocomplete="tel"><span class="err" data-for="telefone"></span></p>
+      <p class="field"><label for="cidade">Cidade / estado</label><input id="cidade" name="cidade" type="text" maxlength="80" autocomplete="address-level2"></p>
+      <p class="field"><label for="formacao">Formação atual</label>
+        <select id="formacao" name="formacao">
+          <option value="">Selecione</option>
+          <option>Graduando</option>
+          <option>Recém-formado</option>
+          <option>Pós-graduando em RHA</option>
+          <option>Já atuo em laboratório de FIV</option>
+          <option>Médico(a)</option>
+          <option>Outro</option>
+        </select></p>
       <p class="field"><label for="curso">Curso de interesse</label>
         <select id="curso" name="curso" required>
           <option value="">Selecione</option>
           <option>FIV na Prática</option>
-          <option>Espermograma + Processamento Seminal</option>
+          <option>Formação Completa em Andrologia</option>
           <option>Manejo Clínico em Reprodução Assistida</option>
-          <option>Outro / treinamento personalizado</option>
+          <option>Vitrificação, ICSI e Biópsia</option>
+          <option>Treinamento personalizado para clínica</option>
+          <option>Ainda não sei / quero orientação</option>
         </select><span class="err" data-for="curso"></span></p>
-      <p class="field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="4" required></textarea><span class="err" data-for="mensagem"></span></p>
-      <button class="btn btn--dark" type="submit">Validar dados</button>
+      <p class="field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="4" maxlength="1000" required></textarea><span class="err" data-for="mensagem"></span></p>
+      <button class="btn btn--dark" type="submit">Enviar pelo WhatsApp</button>
       <p class="form__status" id="formStatus" role="status"></p>
+      <p class="small muted">Ao enviar, você concorda com o uso dos dados para contato comercial, conforme a <a class="link" href="politica-de-privacidade.html">Política de Privacidade</a>.</p>
     </form>
   </div>
 </section>
@@ -441,7 +492,7 @@
     </div>
     <nav aria-label="Rodapé">
       <h4>Navegação</h4>
-      <a href="sobre.html">Sobre a Embriosul</a><a href="#cursos">Cursos</a><a href="#docentes">Corpo docente</a><a href="#contato">Contato</a>
+      <a href="sobre.html">Sobre a Embriosul</a><a href="cursos.html">Todos os cursos</a><a href="#docentes">Corpo docente</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a>
     </nav>
     <div>
       <h4>Cursos</h4>
@@ -451,6 +502,14 @@
   <div class="wrap footer__base"><p class="muted small">© <span id="year"></span> Embriosul. Todos os direitos reservados.</p></div>
 </footer>
 
+<a class="wa" data-wa="página inicial" href="#contato" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.8-.2a12 12 0 0 1-5.9-5.2c-.5-.9-.7-1.6-.6-2.3.1-.6.7-1.5 1.2-1.7.3-.1.7-.1.9.1l1 1.6c.1.3.1.5-.1.8l-.4.5c-.1.2-.2.4 0 .7.5.9 1.6 2 2.5 2.4.3.1.5.1.7-.1l.5-.5c.2-.2.5-.3.8-.2l1.7.9c.2.2.3.6.2 1Z"/></svg>
+  <span>Falar no WhatsApp</span>
+</a>
+<div class="mcta">
+  <a class="btn btn--light btn--sm" href="cursos.html">Ver cursos</a>
+  <a class="btn btn--ghost btn--sm" data-wa="CTA mobile" href="#contato">WhatsApp</a>
+</div>
 <button class="totop" id="toTop" aria-label="Voltar ao topo">↑</button>
 <script src="js/script.js" defer></script>
 </body>
