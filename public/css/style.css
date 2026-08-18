@@ -72,7 +72,7 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 .muted-light{color:rgba(255,255,255,.5);margin:.9rem 0 0}
 /* mesma cor da hero em toda a área, translúcida sobre o vídeo */
 .hero__media::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:color-mix(in srgb,var(--color-secondary) 62%,transparent)}
-.hero__media::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,var(--color-secondary),color-mix(in srgb,var(--color-secondary) 0%,transparent) 30%)}
+.hero__media::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,var(--color-secondary) 0%,color-mix(in srgb,var(--color-secondary) 92%,transparent) 14%,color-mix(in srgb,var(--color-secondary) 70%,transparent) 28%,color-mix(in srgb,var(--color-secondary) 42%,transparent) 42%,color-mix(in srgb,var(--color-secondary) 18%,transparent) 58%,color-mix(in srgb,var(--color-secondary) 4%,transparent) 74%,transparent 88%)}
 .pills{position:absolute;z-index:5;left:clamp(16px,3vw,34px);bottom:clamp(24px,5vh,54px);list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .pills li{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.13);backdrop-filter:blur(10px);border:1px solid var(--hair-light);color:#fff;border-radius:999px;padding:.5rem 1rem;font-size:.78rem;letter-spacing:.02em}
 /* spotlight (diretora) — tom escuro como na referência */
@@ -237,7 +237,7 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 @media (max-width:1000px){
   .hero{grid-template-columns:1fr;height:auto;min-height:0}
   .hero__media{min-height:44vh;max-height:52vh;order:-1}
-  .hero__media::after{background:linear-gradient(0deg,var(--color-secondary),color-mix(in srgb,var(--color-secondary) 0%,transparent) 48%)}
+  .hero__media::after{background:linear-gradient(0deg,var(--color-secondary) 0%,color-mix(in srgb,var(--color-secondary) 85%,transparent) 16%,color-mix(in srgb,var(--color-secondary) 55%,transparent) 32%,color-mix(in srgb,var(--color-secondary) 25%,transparent) 48%,color-mix(in srgb,var(--color-secondary) 6%,transparent) 66%,transparent 82%)}
   .hero__text{padding:clamp(40px,6vh,64px) var(--pad) clamp(32px,5vh,48px) var(--pad)}
   .hero h1{margin-bottom:.9rem}
   .hero__stats{flex-wrap:wrap;gap:14px 22px;margin-top:22px;padding-top:.75rem}
