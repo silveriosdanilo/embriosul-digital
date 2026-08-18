@@ -238,6 +238,7 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
   .hero{grid-template-columns:1fr;height:auto;min-height:0}
   .hero__media{min-height:44vh;max-height:52vh;order:-1}
   .hero__media::after{background:linear-gradient(0deg,var(--color-secondary) 0%,color-mix(in srgb,var(--color-secondary) 85%,transparent) 16%,color-mix(in srgb,var(--color-secondary) 55%,transparent) 32%,color-mix(in srgb,var(--color-secondary) 25%,transparent) 48%,color-mix(in srgb,var(--color-secondary) 6%,transparent) 66%,transparent 82%)}
+  .hero__media img,.hero__media video{-webkit-mask-image:linear-gradient(0deg,transparent 0%,rgba(0,0,0,.5) 18%,#000 45%);mask-image:linear-gradient(0deg,transparent 0%,rgba(0,0,0,.5) 18%,#000 45%)}
   .hero__text{padding:clamp(40px,6vh,64px) var(--pad) clamp(32px,5vh,48px) var(--pad)}
   .hero h1{margin-bottom:.9rem}
   .hero__stats{flex-wrap:wrap;gap:14px 22px;margin-top:22px;padding-top:.75rem}
