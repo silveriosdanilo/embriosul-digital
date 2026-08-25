@@ -349,9 +349,9 @@ em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;color:va
 }
 
 /* ===== landing pages de curso + página sobre ===== */
-.lpbar{position:sticky;top:var(--nav-h,84px);margin-top:var(--nav-h,84px);z-index:40;background:rgba(8,60,87,.94);backdrop-filter:blur(12px);border-top:1px solid var(--hair-light);border-bottom:1px solid var(--hair-light);color:#fff}
+.lpbar{position:sticky;top:var(--nav-h,84px);margin-top:var(--nav-h,84px);z-index:40;background:rgba(8,60,87,.94);backdrop-filter:blur(12px);border-top:1px solid var(--hair-light);border-bottom:1px solid var(--hair-light);color:#fff;display:flex;align-items:center}
 .lpbar + main .coursehead{padding-top:clamp(44px,6vh,76px)}
-.lpbar__inner{max-width:1240px;margin:0 auto;padding:.75rem var(--pad);display:flex;gap:20px;align-items:center;justify-content:flex-start;flex-wrap:wrap;min-height:54px}
+.lpbar__inner{max-width:1240px;margin:0 auto;padding:.75rem var(--pad);display:flex;gap:20px;align-items:center;justify-content:flex-start;flex-wrap:wrap;min-height:54px;width:100%}
 .lpbar__meta{display:flex;gap:clamp(12px,2vw,26px);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);flex-wrap:wrap;align-items:center}
 .lpbar__meta b{font-weight:500;color:#fff}
 .faq{border-top:1px solid var(--hair);margin-top:clamp(20px,3vw,34px)}
